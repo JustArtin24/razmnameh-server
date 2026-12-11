@@ -1,0 +1,10 @@
+{
+  "name": "razmnameh-room-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Two-player WebSocket room relay for Razmnameh",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {"ws": "^8.18.0"}
+}
